@@ -1,5 +1,7 @@
 This is a cleaning function. It quality filters both calving data and milk yield. I thinks this is the reason for why this is run still even though JHE has made a new program for the yield because quality filtering of the fertility data (calving interval) is done in this program. 
 
+It also does some coding of environmental things which might also be a reason why it is needed to run. 
+
 **One should be able to exctract out of this program the quality filters for fertility and then throw away the rest of the program, since JHE program does the quality control for milk yield in the current model**
 
 Input: 
@@ -29,8 +31,18 @@ Declares some matrices for further use
 * ifix vector of length 12
 * iaett vector of length 10
 
-The program is a loop that loops through 1:number of animals. It does a series of error checks. 
-* Leibniz test, this is a test to see if the animal has observations for protein, fat and milk yield in each lactation and checks if it is "legal", so any of 000, 100, 110, 111.  
+Leibniz test is a counting/error function that makes a vector and counts how many instances are of different types of lactation data in the observation file. Structure is as follows:  
+leibniz(0): 000  
+**leibniz(1) : 100  **
+leibniz(2): 010  
+**leibniz(3): 110  **
+leibniz(4): 001  
+leibniz(5): 101  
+leibniz(6): 011  
+**leibniz(7): 111  **
+
+The loop only writes the **bolded** combinations to the output file.
+
 
 **Definitions of constants in loop:  **
 icnt1: counter for observations that have zero yield for 1st lactation  
