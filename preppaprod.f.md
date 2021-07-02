@@ -20,7 +20,7 @@ ms1.err is a list of observations with errors
 * c: calving interval under 305 days
 * f: All three lactations are full (?? dont understand)
 * g: Cow was culled at the end of last lactation (so should be dead but has records after death)
-* j: No lactation found in m6join but still nobody read (what the hell is this???)
+* j: No lactation found in m6join but still nobody read (what is this???)
 * e: Record was locked in m6join (do not understand)
 * h: same calving date used as in previous lactation
 * i: calving date is earlier than last calving date
