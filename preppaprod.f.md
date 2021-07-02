@@ -25,18 +25,11 @@ ms1.err is a list of observations with errors
 * h: same calving date used as in previous lactation
 * i: calving date is earlier than last calving date
 
-Declares some matrices for further use
-`integer prod(31,noani),pl,aett(13,noed),ifix(12),iaett(10)`
-* prod, 31x number of animals (noani)
-* pl (no clue)
-* aett, 13 x noed (dont know what noed is)
-* ifix vector of length 12
-* iaett vector of length 10
-
 ## Structure of the function
-1. Goes through and checks if yield is within reasonable limits and that calving interval is reasonable (above 295 days) and that birthdates are registered. 
+1. Goes through and checks if yield is within reasonable limits and that calving interval is reasonable (above 295 days) and that birthdates are registered. For records that do not fulfill limits the data from that lactation is set to zero.
 
-2. Leibniz test is a counting/error function that makes a vector and counts how many instances are of different types of lactation data in the observation file. Structure is as follows:  
+2. Leibniz test is a counting/error function that makes a vector and counts how many instances are of different types of lactation data in the observation file. Comes after the nonsense filters before so as to remove combinations that are illegal after that filtering step.  
+Structure is as follows:  
 leibniz(0): 000  
 **leibniz(1) : 100**  
 leibniz(2): 010  
