@@ -46,6 +46,7 @@ leibniz(6): 011
 
 The loop only writes the **bolded** combinations to the output file.
 
+3. Read pedigree
 
 **Definitions of constants in loop:  **
 icnt1: counter for observations that have zero yield for 1st lactation  
