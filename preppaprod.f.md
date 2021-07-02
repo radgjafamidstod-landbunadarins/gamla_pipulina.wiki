@@ -1,11 +1,11 @@
-This is a cleaning function. It quality filters both calving data and milk yield. I thinks this is the reason for why this is run still even though JHE has made a new program for the yield because quality filtering of the fertility data (calving interval) is done in this program. 
+This is a cleaning function. It quality filters both calving data and milk yield. I thinks this is the reason for why this is run still even though JHE has made a new program for the yield because quality filtering of the fertility data (calving interval) is done in this program.  
 
-It also does some coding of environmental things which might also be a reason why it is needed to run. 
+It also does some coding of environmental things which might also be a reason why it is needed to run.  
 
-**One should be able to exctract out of this program the quality filters for fertility and then throw away the rest of the program, since JHE program does the quality control for milk yield in the current model**
+**One should be able to exctract out of this program the quality filters for fertility and then throw away the rest of the program, since JHE program does the quality control for milk yield in the current model**  
 
 Input: 
-Takes in the observation file from Huppa. 
+Takes in the observation file from Huppa (this is actually assumed based on flæðiskema rather than known). 
 a. Filters data
 b. Does some coding of environmental effects
 c. Writes the output to disc
@@ -47,7 +47,10 @@ leibniz(6): 011
 The loop only writes the **bolded** combinations to the output file.
 
 3. Read pedigree
-
+4. For each observation it checks if the cow is in the pedigree. Should be thrown out since DMU trace does this. 
+5. Definies environmental codes. Does this through a loop. For each animal in the file it does the following codes:  
+* If the birthyear of the cow is before 1982 it writes a more simplified output. Probably has something to do with the data that was collected before that date.  
+* **impossible to figure out environmental codes without knowing the structure of the prod file. Need to get that from Stefna **
 **Definitions of constants in loop:  **
 icnt1: counter for observations that have zero yield for 1st lactation  
 icnt11: counter for observations that have legal observations for 1st lactation  
@@ -57,14 +60,23 @@ icnt3: counter for observations that have zero yield for 3rd lactation
 icnt31: counter for observations that have legal observations for 3rdlactation  
 inn = fjöldi gripa sem fundust í ættartré  
 innei = fjöldi gripa sem fundust ekki í ættartré  
+cpix = new ID made by combining birthyear, birthfarm and individual ID ??
+aett = matrix for the pedigree file  
 
 ## description of the input file - **this is a major pain in the ass to have to reverse engineer**
+prod(1,i) = birthyear of animal i  
+prod(2,i)  = ID of birthfarm of animal i  
+prod(3,i)  = individual id of animal i  
 prod(4,i) = birthdate 1 ?  
 prod(5,i) = birthdate 2 ?   
+prod(6,i) = ??  
 prod(7,i) = ?  
+prod(8,i) = ??  
+prod(9,i) = ??  
+prod(10, i ) = ??  
 prod(11,i) = calving interval between 1st and 2nd lactation??  
 prod(12,i) = calving interval between 2nd and 3rd??  
 prod(13,i) = calving interval between 3rd and 4th?   
 prod(14,i) = milk yield 1st lactation  
 prod(15,i) = milk yield 2nd lactation  
-prod (16,i) = milk yield 3rd lactation  
+prod(16,i) = milk yield 3rd lactation  
