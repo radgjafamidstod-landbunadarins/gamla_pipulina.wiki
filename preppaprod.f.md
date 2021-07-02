@@ -46,7 +46,8 @@ The loop only writes the **bolded** combinations to the output file.
 5. Definies environmental codes. Does this through a loop. For each animal in the file it does the following codes:  
 * If the birthyear of the cow is before 1982 it writes a more simplified output. Probably has something to do with the data that was collected before that date.  
 *  **TODO REST OF ENVIRONMENTAL CODES**  
-**Definitions of constants in loop:  **
+
+**Definitions of constants in loop:**  
 icnt1: counter for observations that have zero yield for 1st lactation  
 icnt11: counter for observations that have legal observations for 1st lactation  
 icnt2: counter for observations that have zero yield for 2nd lactation  
