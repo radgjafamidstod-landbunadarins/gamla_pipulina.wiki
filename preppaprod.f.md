@@ -33,13 +33,13 @@ Declares some matrices for further use
 
 Leibniz test is a counting/error function that makes a vector and counts how many instances are of different types of lactation data in the observation file. Structure is as follows:  
 leibniz(0): 000  
-**leibniz(1) : 100  **
+**leibniz(1) : 100**  
 leibniz(2): 010  
-**leibniz(3): 110  **
+**leibniz(3): 110**  
 leibniz(4): 001  
 leibniz(5): 101  
 leibniz(6): 011  
-**leibniz(7): 111  **
+**leibniz(7): 111**  
 
 The loop only writes the **bolded** combinations to the output file.
 
