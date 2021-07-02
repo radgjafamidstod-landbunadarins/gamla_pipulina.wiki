@@ -31,7 +31,9 @@ Declares some matrices for further use
 * ifix vector of length 12
 * iaett vector of length 10
 
-Leibniz test is a counting/error function that makes a vector and counts how many instances are of different types of lactation data in the observation file. Structure is as follows:  
+## Structure of the function
+
+2. Leibniz test is a counting/error function that makes a vector and counts how many instances are of different types of lactation data in the observation file. Structure is as follows:  
 leibniz(0): 000  
 **leibniz(1) : 100**  
 leibniz(2): 010  
@@ -54,7 +56,7 @@ icnt31: counter for observations that have legal observations for 3rdlactation
 inn = fjöldi gripa sem fundust í ættartré  
 innei = fjöldi gripa sem fundust ekki í ættartré  
 
-
+## description of the input file - **this is a major pain in the ass to have to reverse engineer**
 prod(4,i) = birthdate 1 ?  
 prod(5,i) = birthdate 2 ?   
 prod(7,i) = ?  
