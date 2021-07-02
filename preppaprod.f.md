@@ -4,6 +4,8 @@ It also does some coding of environmental things which might also be a reason wh
 
 **One should be able to exctract out of this program the quality filters for fertility and then throw away the rest of the program, since JHE program does the quality control for milk yield in the current model**  
 
+This program also *declares* function that do environmental coding although it *doesnt use them* in the program (see lines 495 - 781). Not sure as to why.   
+
 Input: 
 Takes in the observation file from Huppa (this is actually assumed based on flæðiskema rather than known). 
 a. Filters data
