@@ -65,7 +65,7 @@ innei = fjöldi gripa sem fundust ekki í ættartré
 cpix = new ID made by combining birthyear, birthfarm and individual ID ??
 aett = matrix for the pedigree file  
 
-## description of the input file - **this is a major pain in the ass to have to reverse engineer**
+## description of the input file - **information from JHE**
 prod(1,i) = birthyear of animal i  
 prod(2,i)  = ID of birthfarm of animal i  
 prod(3,i)  = individual id of animal i  
