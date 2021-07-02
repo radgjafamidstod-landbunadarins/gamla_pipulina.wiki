@@ -32,6 +32,7 @@ Declares some matrices for further use
 * iaett vector of length 10
 
 ## Structure of the function
+1. Goes through and checks if yield is within reasonable limits and that calving interval is reasonable (above 295 days) and that birthdates are registered. 
 
 2. Leibniz test is a counting/error function that makes a vector and counts how many instances are of different types of lactation data in the observation file. Structure is as follows:  
 leibniz(0): 000  
