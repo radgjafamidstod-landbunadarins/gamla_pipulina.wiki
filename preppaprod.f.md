@@ -128,9 +128,9 @@ index.numb. -  description
 8	iaett(7) = aett(7) = vixl(1) = aett(4) = ??  
 9	iaett(8) = aett(8) = vixl(2) = aett(5) = ??  
 10	iaett(9) = aett(9) = vixl(3) = aett(6) = ??  
-11	2
+11	2  
 12	prod(29,i) = farm number - busnr(skyrslu),  
-13	0
+13	0  
 14	ifix(1) = codeyear, 1st par  
 15	ifix(2) = codeyear, 2nd par  
 16	ifix(3) = codeyear, 3rd par  
