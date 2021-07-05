@@ -15,9 +15,9 @@ Program calls these functions (see below description of each):
 
 Input: 
 Takes in the observation file from Huppa (this is actually assumed based on flæðiskema rather than known). 
-a. Filters data
-b. Does some coding of environmental effects
-c. Writes the output to disc
+a. Filters data  
+b. Does some coding of environmental effects  
+c. Writes the output to disc  
 
 Program writes 3 files. 
 
