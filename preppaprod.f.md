@@ -11,7 +11,7 @@ This program has to be updated manually before each run of the EBVs. Control lin
 
 ## Brief description of function, what goes in and what comes out  
 Input: 
-Takes in the observation file from Huppa and the pedigree file from huppa (probably the pedigree file is not prepared each time but only the additions. 
+Takes in the observation file from Huppa and the pedigree file from huppa (probably the pedigree file is not prepared each time but only the additions.   
 a. Filters data  
 b. Does some coding of environmental effects  
 c. Writes the output to disc . **Output is used by subsequent programs and is called Wxx0**. ms1.err is a list of observations with errors
