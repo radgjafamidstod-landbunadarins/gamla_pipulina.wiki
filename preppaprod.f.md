@@ -6,18 +6,15 @@ It also does some coding of environmental things which might also be a reason wh
 
 The program defines functions at the end which are then called in the main function (a gigantic loop through every line of the observation file from huppa.   
 
-
+## Notes on this program  - KG
+This program has to be updated manually before each run of the EBVs. Control lines have to be modified at the top (to tell the program how many animals are in the observation file from huppa and how many animals are in the pedigree. Yearcodes for date of birth and calvings need to be manually entered. This could and should be simplified. The program can check how many lines there are in the observation file and a automatic function for generating codes should be added in. 
 
 
 Input: 
 Takes in the observation file from Huppa (this is actually assumed based on flæðiskema rather than known). 
 a. Filters data  
 b. Does some coding of environmental effects  
-c. Writes the output to disc  
-
-Program writes 3 files. 
-
-ms1.err is a list of observations with errors
+c. Writes the output to disc . **Output is used by subsequent programs and is called Wxx0**. ms1.err is a list of observations with errors
 * a: No calving date
 * b: yield under 800 kg
 * c: calving interval under 305 days
