@@ -117,51 +117,51 @@ Description of each column in Wxx0. TO BE FINISHED
 `
 
 Wxx0. Description of the file written to Wxx0. This is the best guess as is. Nontrivial to reverse engineer the loops especially when the programs takes information from pedigree output to put into the observation file. 
-
-i = index numer á loop
-iaett(1) = prod(1,i) = birthyear of animal i  
-iaett(2) = prod(2,i) = ID of birthfarm of animal i  
-iaett(3) = prod(3,i) = individual id of animal i  
-iaett(4) = aett(4,pl) = vixl(4) = aett(7,i) = i4 = month of birth of animal i  
-iaett(5) = aett(5) = vixl(5) = aett(8) = ??  
-iaett(6) = aett(6) = vixl(6) = aett(9) = ??  
-iaett(7) = aett(7) = vixl(1) = aett(4) = ??  
-iaett(8) = aett(8) = vixl(2) = aett(5) = ??  
-iaett(9) = aett(9) = vixl(3) = aett(6) = ??  
-2  
-prod(29,i) = farm number - busnr(skyrslu),  
-0  
-ifix(1) = codeyear, 1st par  
-ifix(2) = codeyear, 2nd par  
-ifix(3) = codeyear, 3rd par  
-ifix(4) = codeseas, 1st par  
-ifix(5) = codeseas, 2nd par  
-ifix(6) = codeseas, 3rd par  
-ifix(7) = codeage, 1st par  
-ifix(8) = codeage, 2nd par  
-ifix(9) = codeage, 3rd par  
-ifix(10) = codeci, 1st par  
-ifix(11) = codeci, 2nd par  
-ifix(12) = codeci, 3rd par  
-prod(14,i) = milk yield 1st lactation  
-prod(15,i) = milk yield 2nd lactation  
-prod(16,i) = milk yield 3rd lactation  
-prod(17,i)= fat yield 1st,  
-prod(18,i)= fita2,  
-prod(19,i)= fita3,  
-prod(20,i)= protein1,  
-prod(21,i)= protein2,  
-prod(22,i)= protein3,  
-prod(23,i)= fp1,  
-prod(24,i)= fp2,  
-prod(25,i)= fp3,  
-prod(26,i)= pp1,  
-prod(27,i)= pp2,  
-prod(28,i)= pp3,  
-prod(5,i) = year of 1st calving  
-prod(6,i) = month of 1st calving  
-prod(7,i) = year of 2nd calving  
-prod(8,i) = month of 2nd calving  
-prod(9,i) = year of 3rd calving  
-prod(10, i ) = month of 3rd calving  
+index.numb. \t description
+1	i = index numer á loop
+2	iaett(1) = prod(1,i) = birthyear of animal i  
+3	iaett(2) = prod(2,i) = ID of birthfarm of animal i  
+4	iaett(3) = prod(3,i) = individual id of animal i  
+5	iaett(4) = aett(4,pl) = vixl(4) = aett(7,i) = i4 = month of birth of animal i  
+6	iaett(5) = aett(5) = vixl(5) = aett(8) = ??  
+7	iaett(6) = aett(6) = vixl(6) = aett(9) = ??  
+8	iaett(7) = aett(7) = vixl(1) = aett(4) = ??  
+9	iaett(8) = aett(8) = vixl(2) = aett(5) = ??  
+10	iaett(9) = aett(9) = vixl(3) = aett(6) = ??  
+11	2
+12	prod(29,i) = farm number - busnr(skyrslu),  
+13	0
+14	ifix(1) = codeyear, 1st par  
+15	ifix(2) = codeyear, 2nd par  
+16	ifix(3) = codeyear, 3rd par  
+17	ifix(4) = codeseas, 1st par  
+18	ifix(5) = codeseas, 2nd par  
+19	ifix(6) = codeseas, 3rd par  
+20	ifix(7) = codeage, 1st par  
+21	ifix(8) = codeage, 2nd par  
+22	ifix(9) = codeage, 3rd par  
+23	ifix(10) = codeci, 1st par  
+24	ifix(11) = codeci, 2nd par  
+25	ifix(12) = codeci, 3rd par  
+26	prod(14,i) = milk yield 1st lactation  
+27	prod(15,i) = milk yield 2nd lactation  
+28	prod(16,i) = milk yield 3rd lactation  
+29	prod(17,i)= fat yield 1st,  
+30	prod(18,i)= fita2,  
+31	prod(19,i)= fita3,  
+32	prod(20,i)= protein1,  
+33	prod(21,i)= protein2,  
+34	prod(22,i)= protein3,  
+35	prod(23,i)= fp1,  
+36	prod(24,i)= fp2,  
+37	prod(25,i)= fp3,  
+38	prod(26,i)= pp1,  
+39	prod(27,i)= pp2,  
+40	prod(28,i)= pp3,  
+41	prod(5,i) = year of 1st calving  
+42	prod(6,i) = month of 1st calving  
+43	prod(7,i) = year of 2nd calving  
+44	prod(8,i) = month of 2nd calving  
+45	prod(9,i) = year of 3rd calving  
+46	prod(10, i ) = month of 3rd calving  
 
