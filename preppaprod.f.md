@@ -115,3 +115,53 @@ Description of each column in Wxx0. TO BE FINISHED
      + prod(29,i),0,(ifix(jj),jj=1,12),(prod(jjj,i),jjj=14,28),
      + (prod(jjj,i),jjj=5,10)
 `
+
+Wxx0
+
+i = index numer á loop
+iaett(1) = prod(1,i) = birthyear of animal i  
+iaett(2) = prod(2,i) = ID of birthfarm of animal i  
+iaett(3) = prod(3,i) = individual id of animal i  
+iaett(4) = aett(4,pl) = vixl(4) = aett(7,i) = i4 = month of birth of animal i  
+iaett(5) = aett(5) = vixl(5) = aett(8) = ??  
+iaett(6) = aett(6) = vixl(6) = aett(9) = ??  
+iaett(7) = aett(7) = vixl(1) = aett(4) = ??  
+iaett(8) = aett(8) = vixl(2) = aett(5) = ??  
+iaett(9) = aett(9) = vixl(3) = aett(6) = ??  
+2  
+prod(29,i) = farm number - busnr(skyrslu),  
+0  
+ifix(1) = codeyear, 1st par  
+ifix(2) = codeyear, 2nd par  
+ifix(3) = codeyear, 3rd par  
+ifix(4) = codeseas, 1st par  
+ifix(5) = codeseas, 2nd par  
+ifix(6) = codeseas, 3rd par  
+ifix(7) = codeage, 1st par  
+ifix(8) = codeage, 2nd par  
+ifix(9) = codeage, 3rd par  
+ifix(10) = codeci, 1st par  
+ifix(11) = codeci, 2nd par  
+ifix(12) = codeci, 3rd par  
+prod(14,i) = milk yield 1st lactation  
+prod(15,i) = milk yield 2nd lactation  
+prod(16,i) = milk yield 3rd lactation  
+prod(17,i)= fat yield 1st,  
+prod(18,i)= fita2,  
+prod(19,i)= fita3,  
+prod(20,i)= protein1,  
+prod(21,i)= protein2,  
+prod(22,i)= protein3,  
+prod(23,i)= fp1,  
+prod(24,i)= fp2,  
+prod(25,i)= fp3,  
+prod(26,i)= pp1,  
+prod(27,i)= pp2,  
+prod(28,i)= pp3,  
+prod(5,i) = year of 1st calving  
+prod(6,i) = month of 1st calving  
+prod(7,i) = year of 2nd calving  
+prod(8,i) = month of 2nd calving  
+prod(9,i) = year of 3rd calving  
+prod(10, i ) = month of 3rd calving  
+
