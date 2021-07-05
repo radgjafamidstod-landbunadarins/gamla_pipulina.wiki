@@ -1,15 +1,11 @@
-This is a cleaning function. It quality filters both calving data and milk yield. I thinks this is the reason for why this is run still even though JHE has made a new program for the yield because quality filtering of the fertility data (calving interval) is done in this program.  
+This is a cleaning function. It quality filters **both** calving data and milk yield. I thinks this is the reason for why this is run still even though JHE has made a new program for the yield because quality filtering of the fertility data (calving interval) is done in this program.  
 
 It also does some coding of environmental things which might also be a reason why it is needed to run.  
 
 **One should be able to exctract out of this program the quality filters for fertility and then throw away the rest of the program, since JHE program does the quality control for milk yield in the current model**  
 
-The program defines functions at the end which are then called in the loops.   
-Program calls these functions (see below description of each): 
-`codeyear` 
-`codeseas`  
-`codeage`
-`codeci`  
+The program defines functions at the end which are then called in the main function (a gigantic loop through every line of the observation file from huppa.   
+
 
 
 
@@ -46,13 +42,13 @@ leibniz(5): 101
 leibniz(6): 011  
 **leibniz(7): 111**  
 
-The loop only writes the **bolded** combinations to the output file.
+The loop only writes the **bolded** combinations to the output file. I.e. no cows with milk data for 2nd and 3rd lactation but none for 1st lactation.
 
 3. Read pedigree
 4. For each observation it checks if the cow is in the pedigree. Should be thrown out since DMU trace does this. 
 5. Definies environmental codes. Does this through a loop. For each animal in the file it does the following codes:  
 * If the birthyear of the cow is before 1982 it writes a more simplified output. Probably has something to do with the data that was collected before that date.  
-*  **TODO REST OF ENVIRONMENTAL CODES**  
+*  Makes codes for season of calving, age of animal in months, year and month of calving and calving interval.   
 
 **Definitions of constants in loop:**  
 icnt1: counter for observations that have zero yield for 1st lactation  
@@ -66,7 +62,7 @@ innei = fjöldi gripa sem fundust ekki í ættartré
 cpix = new ID made by combining birthyear, birthfarm and individual ID ??
 aett = matrix for the pedigree file  
 
-## description of the input file - **information from JHE**
+## description of the input file for milk yield- **information from JHE**
 prod(1,i) = birthyear of animal i  
 prod(2,i)  = ID of birthfarm of animal i  
 prod(3,i)  = individual id of animal i  
