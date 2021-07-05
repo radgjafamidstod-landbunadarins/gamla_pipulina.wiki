@@ -54,8 +54,8 @@ icnt2: counter for observations that have zero yield for 2nd lactation
 icnt21: counter for observations that have legal observations for 2nd lactation  
 icnt3: counter for observations that have zero yield for 3rd lactation  
 icnt31: counter for observations that have legal observations for 3rdlactation  
-inn = fjöldi gripa sem fundust í ættartré  
-innei = fjöldi gripa sem fundust ekki í ættartré  
+inn = number of animals with records found in pedigree  
+innei = number of animals with records not found in pedigree
 cpix = new ID made by combining birthyear, birthfarm and individual ID ??
 aett = matrix for the pedigree file  
 
@@ -108,4 +108,5 @@ takes in 5 arguments this fu, ifar = birthyear of animal i, ifman = iaett(10), t
 `codeci`  - *Calving interval*
 Takes in two arguments, ici = calving interval and idisp = reason for culling code. This makes 10 day bins for calving interval uptil 500 days, after that it puts in 3 bins, for 501-550 and 551 - 990 days. Also puts in a special code (codeci 23) for culling reasons 1,2 or 6. 
 
-
+## Description of output Wxx0  
+Description of each column in Wxx0. TO BE FINISHED
