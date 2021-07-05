@@ -6,5 +6,5 @@ Order in which the old program was run
 1. [preppaprod.f](https://github.com/radgjafamidstod-landbunadarins/gamla_pipulina/wiki/preppaprod.f)  
 2. [codeherd.f](https://github.com/radgjafamidstod-landbunadarins/gamla_pipulina/wiki/codeherd.f)  
 3. [allped.f](https://github.com/radgjafamidstod-landbunadarins/gamla_pipulina/wiki/allped.f)  
-4. [codeid.f](https://github.com/radgjafamidstod-landbunadarins/gamla_pipulina/wiki/codeif.f)
+4. [codeid.f](https://github.com/radgjafamidstod-landbunadarins/gamla_pipulina/wiki/codeid.f)
 5. [getif](https://github.com/radgjafamidstod-landbunadarins/gamla_pipulina/wiki/getif.f)
