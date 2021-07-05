@@ -7,7 +7,7 @@ It also does some coding of environmental things which might also be a reason wh
 The program defines functions at the end which are then called in the main function (a gigantic loop through every line of the observation file from huppa.   
 
 ## Notes on this program  - KG
-This program has to be updated manually before each run of the EBVs. Control lines have to be modified at the top (to tell the program how many animals are in the observation file from huppa and how many animals are in the pedigree. Yearcodes for date of birth and calvings need to be manually entered. This could and should be simplified. The program can check how many lines there are in the observation file and a automatic function for generating codes should be added in. 
+This program has to be updated manually before each run of the EBVs. Control lines have to be modified at the top (to tell the program how many animals are in the observation file from huppa and how many animals are in the pedigree. Yearcodes for date of birth and calvings need to be manually entered. This could and should be simplified. The program can check how many lines there are in the observation file and a automatic function for generating codes should be added in. **Quality control of calving interval (above 295 days) should be in Huppa. Should not be able to enter info on calving that cannot be true**
 
 ## Brief description of function, what goes in and what comes out  
 Input: 
