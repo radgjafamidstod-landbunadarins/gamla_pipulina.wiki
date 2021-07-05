@@ -110,7 +110,7 @@ This takes in one argument, iman (the month of calving). It adds 6 to iman if mo
 
 `codeage`   
 takes in 5 arguments this fu, ifar = birthyear of animal i, ifman = iaett(10), this is the month of birth for animal i (it is extremely convoluted how this argument is passed)., ibar = year of calving, ibman = month of calving , iparity = 1,2,3 (called for each parity). iaett(10) is set in the trace program. If the `binsok` program returns true (that is the trace program) iaett(10) is set to aett(13,pl). pl is the line number of the pedigree file. 
-* Note: at some point the month of birth for animal i (ifman) was pulled from the old pedigree file. That part is commented out of the program now. Why this was done I have no idea. As far as I can understand the current code, the year of birth of animal i is gotten from the pedigree file from huppa.is. This is done because the observation file does not have month of birth. This is suboptimal as the observation file from Huppa **should** have all the information to build the environmental codes for the model  
+* Note: at some point the month of birth for animal i (ifman) was pulled from the old pedigree file. That part is commented out of the program now. Why this was done I have no idea. As far as I can understand the current code, the year of birth of animal i is gotten from the pedigree file from huppa.is. *This is done because the observation file does not have month of birth*. This is suboptimal as the observation file from Huppa **should** have all the information to build the environmental codes for the model  
 
 `codeci`  
 Takes in two arguments, ici = calving interval and idisp = reason for culling code. 
