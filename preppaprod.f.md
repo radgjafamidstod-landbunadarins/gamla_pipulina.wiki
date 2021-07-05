@@ -9,7 +9,8 @@ Program calls these functions (see below description of each):
 `codeyear` 
 `codeseas`  
 `codeage`
-`codeci`
+`codeci`  
+
 
 
 Input: 
@@ -110,5 +111,7 @@ This takes in one argument, iman (the month of calving). It adds 6 to iman if mo
 `codeage`   
 takes in 5 arguments this fu, ifar = birthyear of animal i, ifman = iaett(10), this is the month of birth for animal i (it is extremely convoluted how this argument is passed)., ibar = year of calving, ibman = month of calving , iparity = 1,2,3 (called for each parity). iaett(10) is set in the trace program. If the `binsok` program returns true (that is the trace program) iaett(10) is set to aett(13,pl). pl is the line number of the pedigree file. 
 
+`codeci`  
+Takes in two arguments, ici = calving interval and idisp = reason for culling code. 
 
 
