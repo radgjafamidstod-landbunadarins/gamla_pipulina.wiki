@@ -118,7 +118,7 @@ Description of each column in Wxx0. TO BE FINISHED
 
 Wxx0. Description of the file written to Wxx0. This is the best guess as is. Nontrivial to reverse engineer the loops especially when the programs takes information from pedigree output to put into the observation file.  
 index.numb. -  description  
-1	i = index numer á loop
+1	i = index numer á loop  
 2	iaett(1) = prod(1,i) = birthyear of animal i  
 3	iaett(2) = prod(2,i) = ID of birthfarm of animal i  
 4	iaett(3) = prod(3,i) = individual id of animal i  
