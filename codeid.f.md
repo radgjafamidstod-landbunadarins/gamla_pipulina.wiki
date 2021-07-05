@@ -3,5 +3,5 @@ This program makes a new id and sorts them according to this new ID. The main fi
 
 The program just puts in a new variable, running ID that goes from 1:number of records. 
 
-Input: Wxx2
+Input: Wxx2  
 Output: Rmain
