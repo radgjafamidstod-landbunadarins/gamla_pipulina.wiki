@@ -1,3 +1,5 @@
 Code is written in fortran95 I think. There are some C functions that are used. Which are a problem since they don't work unless on some very old software that has to be maintained at LBHÍ
 
 Sometimes each line begins with a number. That I think is leftover from fixed-form-fortran and can be used by `goto` statements for control flow. Unless there is a goto statement somewhere they do not have any practical function
+
+`read (10, 239)` means to open connection 10 and use formatting declared in 239. This is the key to understanding the input
