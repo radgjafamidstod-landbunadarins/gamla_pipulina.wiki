@@ -108,7 +108,7 @@ Takes in two arguments, iar and iman. These are year and month of calving. Makes
 This takes in one argument, iman (the month of calving). It adds 6 to iman if month of calving is below 7 (July) or subtracts 6 if birthmonth is above 7. So a 7-13 in season code means calving in the first half of the year while 1-6 means a calving in the second half of the year. 
 
 `codeage`   
-takes in 5 arguments this fu, ifar = birthyear of animal i, ifman = iaett(10) ??, ibar = year of calving, ibman = month of calving , iparity = 1,2,3 (called for each parity). iaett(10) is set in the trace program. If the `binsok` program returns true (that is the trace program) iaett(10) is set to aett(13,pl). pl is the line number of the pedigree file. 
+takes in 5 arguments this fu, ifar = birthyear of animal i, ifman = iaett(10), this is the month of birth for animal i (it is extremely convoluted how this argument is passed)., ibar = year of calving, ibman = month of calving , iparity = 1,2,3 (called for each parity). iaett(10) is set in the trace program. If the `binsok` program returns true (that is the trace program) iaett(10) is set to aett(13,pl). pl is the line number of the pedigree file. 
 
 
 
