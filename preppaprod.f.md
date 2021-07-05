@@ -4,7 +4,13 @@ It also does some coding of environmental things which might also be a reason wh
 
 **One should be able to exctract out of this program the quality filters for fertility and then throw away the rest of the program, since JHE program does the quality control for milk yield in the current model**  
 
-This program also *declares* function that do environmental coding although it *doesnt use them* in the program (see lines 495 - 781). Not sure as to why. 
+The program defines functions at the end which are then called in the loops.   
+Program calls these functions (see below description of each): 
+`codeyear` 
+`codeseas`  
+`codeage`
+`codeci`
+
 
 Input: 
 Takes in the observation file from Huppa (this is actually assumed based on flæðiskema rather than known). 
@@ -91,5 +97,18 @@ prod(28,i)= pp3,
 prod(29,i)= farm number - busnr(skyrslu),  
 prod(30,i)= id (gripanr),   
 prod(31,i)= unknown,   
+
+## Functions and what they are for  
+The program defines a number of functions at the end of the document. I presume the order
+
+`codeyear`  
+Takes in two arguments, iar and iman. These are year and month of calving. Makes a new variable ima from iar*100+iman. This makes a longdate of the type yyyyddm and then assigns codeyears based on this variable. This is updated manually for each run of the program. It puts the yearcode 0 for all animals born before 1979.
+
+`codeseas`  
+This takes in one argument, iman (the month of calving). It adds 6 to iman if month of calving is below 7 (July) or subtracts 6 if birthmonth is above 7. So a 7-13 in season code means calving in the first half of the year while 1-6 means a calving in the second half of the year. 
+
+`codeage`   
+takes in 5 arguments this fu, ifar = birthyear of animal i, ifman = iaett(10) ??, ibar = year of calving, ibman = month of calving , iparity = 1,2,3 (called for each parity). iaett(10) is set in the trace program. If the `binsok` program returns true (that is the trace program) iaett(10) is set to aett(13,pl). pl is the line number of the pedigree file. 
+
 
 
