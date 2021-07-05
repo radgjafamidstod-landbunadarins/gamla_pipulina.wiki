@@ -1,8 +1,8 @@
 ## Notes on program - KG   
-This should be substantially simplified. The code is quite complex to do a simple thing. It should put a simple integer for a fixed effect for farm ID where the record is made. S
+This should be substantially simplified. The code is quite complex to do a simple thing. It should put a simple integer for a fixed effect for farm ID where the record is made.  
 ## Brief description of the program
 According to the documentation in the function. This function does the following: 
-1. reads as input the output from preppaprod.f (Wxx0)   
+1. reads as input the output from preppaprod.f (Wxx0)    
 2. sorts the data on farm ID and writes that output to disc (output Wxx1)
 3. Reads Wxx1 from disc and makes codes for herds  
 
