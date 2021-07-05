@@ -110,3 +110,8 @@ Takes in two arguments, ici = calving interval and idisp = reason for culling co
 
 ## Description of output Wxx0  
 Description of each column in Wxx0. TO BE FINISHED
+`c... Write out to new file
+        write(20,239)i,(iaett(j),j=1,9),2,
+     + prod(29,i),0,(ifix(jj),jj=1,12),(prod(jjj,i),jjj=14,28),
+     + (prod(jjj,i),jjj=5,10)
+`
