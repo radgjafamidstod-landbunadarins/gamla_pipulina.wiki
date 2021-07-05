@@ -1,4 +1,5 @@
 ## Notes on program - KG   
+This should be substantially simplified. The code is quite complex to do a simple thing. It should put a simple integer for a fixed effect for farm ID where the record is made. S
 ## Brief description of the program
 According to the documentation in the function. This function does the following: 
 1. reads as input the output from preppaprod.f (Wxx0)   
@@ -9,4 +10,6 @@ According to the documentation in the function. This function does the following
 
 `call exec('sort -n +0.10 -0.17 /home/elsa/Kyr/mjolk/vinnsla/Wxx0 -o/home/elsa/Kyr/mjolk/vinnsla/Wxx1') `
 1. First bit reads the file from `preppaprod.f`, sorts it and saves the sorted file to disc. It calls sort from unix CMD and numerically sorts. sort takes in the whole line as sort key - year of birth is first so the output is sorted by year of birth. **Have no clue what these +0.10 and -0.17 mean on the sort command..**
-2. Second bit opens Wxx1, the sorted file from 1. This is defined as ny, a long vector with 40 witdh. The variables of interest are ny(3) and ny(13). It is non trivial to figure out which number this refers to. As it is not clear in the preppaprod.f file how the format is defined. 
+2. Second bit opens Wxx1, the sorted file from 1. This is defined as ny, a long vector with 40 witdh. The variables of interest are ny(3) = birthfarm of animal i and ny(13) = farm ID where the record is made.
+* Point of this function is to make a simple variable for herds. It seems to overwrite the elements in Wxx1 which store the ID of the herd where the observation is made.
+ * This is a strange function, it is not a loop. It has a control flow in the read statement, which points it to a line below which prints into the terminal the number of herds (ih1).  However in many years it definetly runs lines above, which check if the birthfarm ID is greater than the number of herds (ih1), in which case it updates the number of herds (ih1+1) and changes the id of farm where the record is made to match the current maximum number of herds. 
