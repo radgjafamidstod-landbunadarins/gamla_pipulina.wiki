@@ -116,7 +116,7 @@ Description of each column in Wxx0. TO BE FINISHED
      + (prod(jjj,i),jjj=5,10)
 `
 
-Wxx0
+Wxx0. Description of the file written to Wxx0. This is the best guess as is. Nontrivial to reverse engineer the loops especially when the programs takes information from pedigree output to put into the observation file. 
 
 i = index numer á loop
 iaett(1) = prod(1,i) = birthyear of animal i  
