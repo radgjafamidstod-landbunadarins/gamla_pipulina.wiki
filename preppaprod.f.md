@@ -99,20 +99,20 @@ prod(29,i)= farm number - busnr(skyrslu),
 prod(30,i)= id (gripanr),   
 prod(31,i)= unknown,   
 
-## Functions and what they are for  
-The program defines a number of functions at the end of the document. I presume the order
+## Environmental codes for fixed effects  
+The program defines a number of functions at the end of the document. They are to code for certain environmental effects. These are general things which are needed for most traits I presume so they should not be inside a program specifically for milk yield. Also JHE has made another program that does the quality control for milk yield.
 
-`codeyear`  
+`codeyear`  *Year and month of calving*
 Takes in two arguments, iar and iman. These are year and month of calving. Makes a new variable ima from iar*100+iman. This makes a longdate of the type yyyyddm and then assigns codeyears based on this variable. This is updated manually for each run of the program. It puts the yearcode 0 for all animals born before 1979.
 
-`codeseas`  
+`codeseas`  *Season of calving*
 This takes in one argument, iman (the month of calving). It adds 6 to iman if month of calving is below 7 (July) or subtracts 6 if birthmonth is above 7. So a 7-13 in season code means calving in the first half of the year while 1-6 means a calving in the second half of the year. 
 
-`codeage`   
+`codeage`   - *Age of animal in months*
 takes in 5 arguments this fu, ifar = birthyear of animal i, ifman = iaett(10), this is the month of birth for animal i (it is extremely convoluted how this argument is passed)., ibar = year of calving, ibman = month of calving , iparity = 1,2,3 (called for each parity). iaett(10) is set in the trace program. If the `binsok` program returns true (that is the trace program) iaett(10) is set to aett(13,pl). pl is the line number of the pedigree file. 
 * Note: at some point the month of birth for animal i (ifman) was pulled from the old pedigree file. That part is commented out of the program now. Why this was done I have no idea. As far as I can understand the current code, the year of birth of animal i is gotten from the pedigree file from huppa.is. *This is done because the observation file does not have month of birth*. This is suboptimal as the observation file from Huppa **should** have all the information to build the environmental codes for the model  
 
-`codeci`  
-Takes in two arguments, ici = calving interval and idisp = reason for culling code. 
+`codeci`  - *Calving interval*
+Takes in two arguments, ici = calving interval and idisp = reason for culling code. This makes 10 day bins for calving interval uptil 500 days, after that it puts in 3 bins, for 501-550 and 551 - 990 days. Also puts in a special code (codeci 23) for culling reasons 1,2 or 6. 
 
 
