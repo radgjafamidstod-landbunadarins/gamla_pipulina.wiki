@@ -2,7 +2,7 @@ Welcome to the gamla_pipulina wiki!
 
 Here is documentation for the old functions that are used in the calculation of EBVs for icelandic dairy cattle
 
-Order in which the old program was run
+Order in which the old program was run for old milk yield calculation. Now a test day model is used - however the old code is still necessary for other traits.
 1. [preppaprod.f](https://github.com/radgjafamidstod-landbunadarins/gamla_pipulina/wiki/preppaprod.f)  
 2. [codeherd.f](https://github.com/radgjafamidstod-landbunadarins/gamla_pipulina/wiki/codeherd.f)  
 3. [allped.f](https://github.com/radgjafamidstod-landbunadarins/gamla_pipulina/wiki/allped.f)  
