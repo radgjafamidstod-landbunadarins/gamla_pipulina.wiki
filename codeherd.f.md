@@ -16,4 +16,4 @@ According to the documentation in the function. This function does the following
  * This is a strange function, it is not a loop. It has a control flow in the read statement, which points it to a line below which prints into the terminal the number of herds (ih1).  However in many years it definetly runs lines above, which check if the birthfarm ID is greater than the number of herds (ih1), in which case it updates the number of herds (ih1+1) and changes the id of farm where the record is made to match the current maximum number of herds. 
 
 ## Structure of Wxx2
-`  239 format(i6,3(i4,i7,i4),i1,i6,i4,12i2,9i5,6i4)` This is the structure of Rmain. it has 40 columns. TO DO to figure out which is which. AFAIK Wxx0 had 46 columns.
+`  239 format(i6,3(i4,i7,i4),i1,i6,i4,12i2,9i5,6i4)` This is the structure of Rmain. it has 40 columns. It seems to be that the last six columns from Wxx0 are dropped. These are the month and year of calving of lactations 1:3. It would make sense as the codes have been registered and these values are not needed downstream. 
