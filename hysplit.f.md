@@ -25,7 +25,7 @@ I think this could be the explanation for lines 85:93
 2. Puts fix(2) and fix(3) as fix(1) - fix(1) is the sequential number of farm  
 3. If fix(4) (age code) is not 0 then +1 is added to the proper place in dist, line of the corresponding farm and column of the corresponding year class.  
 4. goto 1 points the program back to the read function to repeat. I think this is called an implied do loop.  
-Note: goto should be avoided at all costs in code, since it makes the program very difficult to follow!
+Note: goto should be avoided at all costs in code, since it makes the program very difficult to follow! [This](https://stackoverflow.com/questions/12567087/implied-do-vs-explicit-loop-with-io) stackexchange does indicate that implied do loops are very efficient so that might explain why it is coded in this way. 
 
 
 Dist is a counting matrix. It has dimensions of `number_herds x number_years`. It is filled up in line 88:90,  
