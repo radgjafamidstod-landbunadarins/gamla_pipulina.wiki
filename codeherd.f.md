@@ -1,11 +1,11 @@
 ## Notes on program - KG   
-This should be substantially simplified. The code is quite complex to do a simple thing. It puts a integer for a fixed effect for farm ID where the record is made, running from 1: number of herds (1371 as of january 2021).  
+This should be substantially simplified. The code is quite complex to do a simple thing. It puts a integer for a fixed effect for farm ID where the record is made, running from 1: number of herds (1374 as of january 2021).  
 ## Brief description of the program
 According to the documentation in the function. This function does the following: 
 1. reads as input the output from preppaprod.f (Wxx0)    
 2. sorts the data on farm ID and writes that output to disc (output Wxx1)
 3. Reads Wxx1 from disc and makes codes for herds  
-4. Writes output Wxx2, I believe it is the same as in preppaprod.f - but with integers 1:1370 for farm numbers. 
+4. Writes output Wxx2, I believe it is the same as in preppaprod.f - but with integers 1:1374 for farm numbers. 
 
 ## Detailed description
 
