@@ -14,3 +14,6 @@ According to the documentation in the function. This function does the following
 2. Second bit opens Wxx1, the sorted file from 1. This is defined as ny, a long vector with 40 witdh. The variables of interest are ny(3) = birthfarm of animal i and ny(13) = farm ID where the record is made.
 * Point of this function is to make a simple variable for herds. It seems to overwrite the elements in Wxx1 which store the ID of the herd where the observation is made.
  * This is a strange function, it is not a loop. It has a control flow in the read statement, which points it to a line below which prints into the terminal the number of herds (ih1).  However in many years it definetly runs lines above, which check if the birthfarm ID is greater than the number of herds (ih1), in which case it updates the number of herds (ih1+1) and changes the id of farm where the record is made to match the current maximum number of herds. 
+
+## Structure of Wxx2
+`  239 format(i6,3(i4,i7,i4),i1,i6,i4,12i2,9i5,6i4)` This is the structure of Rmain. it has 40 columns. TO DO to figure out which is which. AFAIK Wxx0 had 46 columns.
