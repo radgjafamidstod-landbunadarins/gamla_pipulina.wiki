@@ -115,8 +115,8 @@ Description of each column in Wxx0. TO BE FINISHED
      + prod(29,i),0,(ifix(jj),jj=1,12),(prod(jjj,i),jjj=14,28),
      + (prod(jjj,i),jjj=5,10)
 `
-Format statement is: `  239 format(i6,3(i4,i7,i4),i1,i6,i4,12i2,9i5,6i4,3(i4,i2))` and has 46 columns. This is strange since the output of downstream Wxx2 has 40 columns
-Wxx0. Description of the file written to Wxx0. This is the best guess as is. Nontrivial to reverse engineer the loops especially when the programs takes information from pedigree output to put into the observation file.  
+Format statement is: `  239 format(i6,3(i4,i7,i4),i1,i6,i4,12i2,9i5,6i4,3(i4,i2))` and has 46 columns. This is strange since the output of downstream Wxx2 has 40 columns  
+**Wxx0. Description of the file written to Wxx0.**   This is the best guess as is. Nontrivial to reverse engineer the loops especially when the programs takes information from pedigree output to put into the observation file.  
 index.numb. -  description  
 1	i = index numer á loop  
 2	iaett(1) = prod(1,i) = birthyear of animal i  
