@@ -62,3 +62,8 @@ c......count HY classes larger than 2 for this herd
           tclass(j)=dist(i,j)
         enddo
 ```
+
+TODO: 
+1. Review how it updates bin sizes in HY classes
+2. Review how it builds hy matrix
+3. Check what Rhydis.1st/2nd/3rd contain - I believe it is the observations.
