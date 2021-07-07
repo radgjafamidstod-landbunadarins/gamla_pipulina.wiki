@@ -10,3 +10,4 @@ Output: Rmain
 Same as Wxx2, with one column with unique running ID added at the front. 
 
 `210 format(i6,a149)` is the formatting statement. Means to write one integer of length 6 and a charachter of length 149 (everything else). 
+What is surprising is that the new ID is appended at the front. This is surprising since it doesnt seem that the i from preppaprod.f is ever dropped.
