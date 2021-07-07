@@ -11,9 +11,23 @@ According to the documentation in the function. This function does the following
 
 `call exec('sort -n +0.10 -0.17 /home/elsa/Kyr/mjolk/vinnsla/Wxx0 -o/home/elsa/Kyr/mjolk/vinnsla/Wxx1') `
 1. First bit reads the file from `preppaprod.f`, sorts it and saves the sorted file to disc. It calls sort from unix CMD and numerically sorts. sort takes in the whole line as sort key - year of birth is first so the output is sorted by year of birth. **Have no clue what these +0.10 and -0.17 mean on the sort command..**
-2. Second bit opens Wxx1, the sorted file from 1. This is defined as ny, a long vector with 40 witdh. The variables of interest are ny(3) = birthfarm of animal i and ny(13) = farm ID where the record is made.
-* Point of this function is to make a simple variable for herds. It seems to overwrite the elements in Wxx1 which store the ID of the herd where the observation is made.
- * This is an implied do loop in the read function. AFAIK it works by reading one line at a time and uses end= to point it out of the loop once it has read all the data.  
+2. Second part opens Wxx1 and checks if the herd ID's are correct.  
+
+```fortran  123 read(10,239,end=199)ny
+        if(ny(3).gt.lasth)then
+          ih1=ih1+1
+          lasth=ny(3)
+          print *,'New herd: ',ih1
+        endif
+c... store informations in correct cells for this cow
+          ny(13)=ih1
+c... Write out to new file
+        write(20,239)ny
+      goto 123
+  199 print *,'Number of herds: ',ih1
+```  
+Since this structure took a lot of effort to figure out it makes sense to document it. It is used quite a lot in the code. This is an implied loop. 
+The function reads sequentially one line at a time. It checks if the number of the herd is larger then the number of the last herd. If it is larger, then it updates the ticker (ih1) by +1 and puts that into the new running ID for herds. When the read function reaches the end of file marker in the input it jumps to segment 199 and thereby out of the loop. 
 
 ## Structure of Wxx2
 `  239 format(i6,3(i4,i7,i4),i1,i6,i4,12i2,9i5,6i4)` This is the structure of Rmain. it has 40 columns. It seems to be that the last six columns from Wxx0 are dropped. These are the month and year of calving of lactations 1:3. It would make sense as the codes have been registered and these values are not needed downstream. 
