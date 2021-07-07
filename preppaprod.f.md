@@ -128,9 +128,9 @@ index.numb. -  description
 8	iaett(7) = aett(7) = vixl(1) = aett(4) = ??  
 9	iaett(8) = aett(8) = vixl(2) = aett(5) = ??  
 10	iaett(9) = aett(9) = vixl(3) = aett(6) = ??  
-11	2 **I am somewhat certain this is read with nr. 12, farm number**    
+11	2 **Probably sex of animal**    
 12	prod(29,i) = farm number - busnr(skyrslu),  
-13	0 **I am somewhat certain this is read with nr. 12, farm number**    
+13	0 ** this is a placeholder for the new farm ID made in codeherd.f**    
 14	ifix(1) = codeyear, 1st par  
 15	ifix(2) = codeyear, 2nd par  
 16	ifix(3) = codeyear, 3rd par  
