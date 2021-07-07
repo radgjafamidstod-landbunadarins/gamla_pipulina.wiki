@@ -5,7 +5,7 @@ According to the documentation in the function. This function does the following
 1. reads as input the output from preppaprod.f (Wxx0)    
 2. sorts the data on farm ID and writes that output to disc (output Wxx1)
 3. Reads Wxx1 from disc and makes codes for herds  
-4. Writes output Wxx2, I believe it is the same as in preppaprod.f - but with integers 1:1374 for farm numbers. 
+4. Writes output Wxx2 - same column structure as in Wxx0 
 
 ## Detailed description
 
