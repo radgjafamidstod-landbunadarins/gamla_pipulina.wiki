@@ -1,6 +1,6 @@
 # Description 
 
-This programs makes fixed effects for seaon - herd - year. Does some checking of bin sizes. Program requires a bunch of parameters in the control section. 
+This programs makes fixed effects for seaon - herd - year. Does some checking of bin sizes. Program requires a bunch of parameters in the control section. This is a very important piece of the program. It should be thoroughly analyzed and properly documented and then implemented into the new pipeline. It is conceivable that JHE already has done this in his work on TDM model. 
 
 ## Input and output
 Needs to know the number of animals in the pedigree, number of traits (in this case 3, since this is milk). Number of herds (which is calculated in  [codeherd.f](https://github.com/radgjafamidstod-landbunadarins/gamla_pipulina/wiki/codeherd.f) and number of year classes. This has to be updated each time the program is run. It has a parameter that defines the minimum amount of herdmates that are considered legal (x=3).
@@ -10,7 +10,8 @@ Output:
 * Rhydis.1st  
 * Rhydis.2nd  
 * Rhydis.3rd  
-* Fixed.txt (this is a classification table I think)
+* Fixed.txt (this is the important bit, it is the fixed effects in the model)
+* * It is a large vector with all the codes for environment and assigns each animal into herd-year groups. 
 
 ## Detailed description
 
