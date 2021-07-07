@@ -11,7 +11,7 @@ Output:
 * Rhydis.2nd  
 * Rhydis.3rd  
 * Fixed.txt (this is the important bit, it is the fixed effects in the model)
-* * It is a large vector with all the codes for environment and assigns each animal into herd-year groups. 
+* * It is a large vector (nrow = n.animal) with all the codes for environment and assigns each animal into herd-year groups. 
 
 ## Detailed description
 
