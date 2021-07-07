@@ -18,9 +18,9 @@ Note on formatting of read:
 `    1 read(09,'(52x,i6,i4,12i2)',end=2)hj,fix(1),(fix(k),k=4,15)` 
 It puts in the data from Rmain into 4 holders. hj, which is defined as an integer, and then the first element of fix as well as elements 4:15 (n=12).  
 The format statement `'(52x,i6,i4,12i2)'` means to skip the first 52 columns, then:  
-* integer of length 6 (old farm number/skýrsluhaldsbú) - hj
+* integer of length 6 (old farm number/skýrsluhaldsbú) - hj  
 * integer of length 4 (farm ID, which was changed in codeherd.f) fix(1)  
-* 12 integers of length 2 (environmental codes). This saves a lot of memory since not everything from Rmain is needed in this program. Doubt that this is needed today as memory is not an issue to the extend it was. fix(4:12)
+* 12 integers of length 2 (environmental codes). This saves a lot of memory since not everything from Rmain is needed in this program. Doubt that this is needed today as memory is not an issue to the extend it was. fix(4:12)  
 ```fortran
 c...2000 vandi
   239 format(i6,3(i4,i7,i4),i1,i6,i4,12i2,9i5,6i4)
