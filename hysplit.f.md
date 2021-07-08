@@ -1,5 +1,5 @@
 # Description 
-
+[hysplit.f](https://github.com/radgjafamidstod-landbunadarins/gamla_pipulina/blob/main/hysplit.f)  
 This programs makes fixed effects for seaon - herd - year. Does some checking of bin sizes. Program requires a bunch of parameters in the control section. This is a very important piece of the program. It should be thoroughly analyzed and properly documented and then implemented into the new pipeline. It is conceivable that JHE already has done this in his work on TDM model. 
 
 ## Input and output
