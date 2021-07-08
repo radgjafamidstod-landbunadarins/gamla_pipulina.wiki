@@ -2,7 +2,7 @@ Welcome to the gamla_pipulina wiki!
 
 Here is documentation for the old functions that are used in the calculation of EBVs for icelandic dairy cattle.
 
-A graphical representation of the program and its output is found [here](https://viewer.diagrams.net/?target=blank&highlight=0000ff&edit=_blank&layers=1&nav=1&title=gamla%20pipul%C3%B6gn.drawio#Uhttps%3A%2F%2Fraw.githubusercontent.com%2Fradgjafamidstod-landbunadarins%2Fgamla_pipulina%2Fmain%2Fgamla%2520pipul%25C3%25B6gn.drawio). **Also contains descriptions of output**.
+A graphical representation of the program and its output is found [here](https://viewer.diagrams.net/?highlight=0000ff&edit=_blank&layers=1&nav=1&title=gamla%20pipul%C3%B6gn.drawio#Uhttps%3A%2F%2Fraw.githubusercontent.com%2Fradgjafamidstod-landbunadarins%2Fgamla_pipulina%2Fmain%2Fgamla%2520pipul%25C3%25B6gn.drawio). **Also contains descriptions of output**.
 
 Some notes on fortran code are found [here](https://github.com/radgjafamidstod-landbunadarins/gamla_pipulina/wiki/Fortran-memo)
 
