@@ -122,6 +122,11 @@ For the solving of equations the program writes out a matrix called hy [n.obs x 
 30. pp2, 
 31. pp3, 
 
-* Rhydis.1st has the observations for all animals for protein %. 3 columns, 1st,2nd,3rd lactation  
-* Rhydis.2nd has the observations for all animals for fat % 3 columns, 1st,2nd,3rd lactation  
-* Rhydis.3rd has the observations for all animals for protein yield 3 columns, 1st,2nd,3rd lactation  
+Other files written out (probably not needed since DMU has 1).  
+* trait1.txt has the observations for all animals for milk yield 3 columns, 1st,2nd,3rd lactation  
+* trait2.txt has the observations for all animals for fat yield 3 columns, 1st,2nd,3rd lactation  
+* trait3.txt has the observations for all animals for protein yield 3 columns, 1st,2nd,3rd lactation  
+* trait4.txt has the observations for all animals for fat % 3 columns, 1st,2nd,3rd lactation  
+* trait5.txt has the observations for all animals for protein %. 3 columns, 1st,2nd,3rd lactation  
+* birthy.txt has the orginal farm id for all animals
+* sex.txt has the sex of all animals
