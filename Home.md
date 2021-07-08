@@ -6,8 +6,6 @@ A graphical representation of the program and its output is found [here](https:/
 
 Some notes on fortran code are found [here](https://github.com/radgjafamidstod-landbunadarins/gamla_pipulina/wiki/Fortran-memo)
 
-Memo on the changes made to the observation file [here](https://github.com/radgjafamidstod-landbunadarins/gamla_pipulina/wiki/Observation-file)
-
 Order in which the old program was run for old milk yield calculation. Now a test day model is used - however the old code is still necessary for other traits.
 1. [preppaprod.f](https://github.com/radgjafamidstod-landbunadarins/gamla_pipulina/wiki/preppaprod.f)  
 2. [codeherd.f](https://github.com/radgjafamidstod-landbunadarins/gamla_pipulina/wiki/codeherd.f)  
