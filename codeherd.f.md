@@ -6,8 +6,8 @@ This should be substantially simplified. The code is quite complex to do a simpl
 According to the documentation in the function. This function does the following: 
 1. reads as input the output from preppaprod.f (Wxx0)    
 2. sorts the data on farm ID and writes that output to disc (output Wxx1)
-3. Reads Wxx1 from disc and makes codes for herds  
-4. Writes output Wxx2 - drops last 6 columns, otherwise same structure as Wxx0
+3. Reads Wxx1 from disc and makes codes for herds, writes output as Wxx2, drops last 6 columns, otherwise same structure as Wxx0  
+4. reads input Wxx2 - sorts, deletes Wxx1, and saves as **Wxx1**
 
 ## Detailed description
 
