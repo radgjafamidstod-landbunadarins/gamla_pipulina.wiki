@@ -1,6 +1,9 @@
-# Description 
+## Description 
 [hysplit.f](https://github.com/radgjafamidstod-landbunadarins/gamla_pipulina/blob/main/hysplit.f)  
 This programs makes fixed effects for seaon - herd - year. Does some checking of bin sizes. Program requires a bunch of parameters in the control section. This is a very important piece of the program. It should be thoroughly analyzed and properly documented and then implemented into the new pipeline. It is conceivable that JHE already has done this in his work on TDM model. 
+
+## Notes on program - KG 
+Performance wise I do not think this part requires very optimized code, since although it does a large nested loop (n.farms x n.years) ~ 50k cycles, the computations are not memory heavy, nothing needs to be written to disc except at the end. The pertinant bits in this program is the bit which checks bin sizes for herd-year classes and updates. The focus of this article is on the working of that code. 
 
 ## Input and output
 Needs to know the number of animals in the pedigree, number of traits (in this case 3, since this is milk). Number of herds (which is calculated in  [codeherd.f](https://github.com/radgjafamidstod-landbunadarins/gamla_pipulina/wiki/codeherd.f) and number of year classes. This has to be updated each time the program is run. It has a parameter that defines the minimum amount of herdmates that are considered legal (x=3).
@@ -81,6 +84,44 @@ c...check if last HY class has enough members
 
 ```
 
-TODO: 
-2. Review how it builds hy matrix
-3. Check what Rhydis.1st/2nd/3rd contain - I believe it is the observations.
+### Building hy matrix
+For the solving of equations the program writes out a matrix called hy [n.obs x n.fixed.effects). This will not be built the same way in the future since DMU wants a single file with observations (real) and codes for fixed effects (integers). So that part of the program will be defunct. 
+
+
+### Output
+* Fixed effects, n.obs x n.fixed effects. Note that the rows are arranged so row = 1 is animal with running ID = 1. Columns are:
+1. farm.numb.orginal 
+2. hy.code.lact1
+3. hy.code.lact2
+4. hy.code.lact3
+5. 14 ifix(1) = codeyear, 1st par  
+6. codeyear, 2ndpar  
+7. codeyear, 3rdpar  
+8. codeseas, 1stpar  
+9. codeseas, 2ndpar  
+10. codeseas, 3rdpar  
+11. codeage, 1stpar  
+12. codeage, 2ndpar  
+13. codeage, 3rdpar  
+14. codeci, 1stpar  
+15. codeci, 2ndpar  
+16. codeci, 3rdpar  
+17. milk yield1stpar  
+18. milk yield2ndpar  
+19. milk yield3rdpar  
+20. fat yield1stpar  
+21. fita2, yield2ndpar  
+22. fita3, yield3rdpar  
+23. protein1, yield1stpar  
+24. protein2, yield2ndpar  
+25. protein3, yield3rdpar  
+26. fp1, 
+27. fp2, 
+28. fp3, 
+29. pp1, 
+30. pp2, 
+31. pp3, 
+
+* Rhydis.1st has the observations for all animals for protein %. 3 columns, 1st,2nd,3rd lactation  
+* Rhydis.2nd has the observations for all animals for fat % 3 columns, 1st,2nd,3rd lactation  
+* Rhydis.3rd has the observations for all animals for protein yield 3 columns, 1st,2nd,3rd lactation  
