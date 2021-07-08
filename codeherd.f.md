@@ -1,3 +1,5 @@
+[codeherd.f](https://github.com/radgjafamidstod-landbunadarins/gamla_pipulina/blob/main/codeherd.f)
+
 ## Notes on program - KG   
 This should be substantially simplified. The code is quite complex to do a simple thing. It puts a integer for a fixed effect for farm ID where the record is made, running from 1: number of herds (1374 as of january 2021).  
 ## Brief description of the program
