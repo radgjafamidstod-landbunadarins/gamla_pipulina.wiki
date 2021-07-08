@@ -62,8 +62,25 @@ c......count HY classes larger than 2 for this herd
           tclass(j)=dist(i,j)
         enddo
 ```
+If herd-year classes are illegal, i.e. it contains fewer than x=3 members it does a series of checks. If the herd-year class is of a too low size, it combines it with the year above (so older lactations). It then checks to see if that was enough and does this once. This is enough since x = 3. **However this means that this code could not handle an arbitrary number for x - since the checks would need to be redesigned**.  
+
+It uses the vector `index `to keep track of which year codes are supposed to be assigned to each year group. Index is a vector of length equal to the number of years. For example, suppose an animal from farm i is in codeyear 3 which was too small and was combined with codeyear 2. This would mean that in dist ( i, 3) = 2 which is then combined with the farm ID to make a HY variable in the aptly named matrix hy. 
+
+The way the program combines classes is via this loop. Remember that the loop is through each farm, through each year. It checks if the number of animals in current year is less than x=3. If it is, it adds the number of animals in this class to the number of animals in last year and sets the HY group for current year as the HY group from last year. 
+
+```fortran
+c...check if last HY class has enough members
+            oic1=ic1
+            if(tclass(itclass(ic1)).lt.x)then 
+              tclass(itclass(ic1-1))=tclass(itclass(ic1-1))+ 
+     +        tclass(itclass(ic1))
+              tclass(itclass(ic1))=0 
+              index(itclass(ic1))=ic1-1 
+              ic1=ic1-1 
+            endif
+
+```
 
 TODO: 
-1. Review how it updates bin sizes in HY classes
 2. Review how it builds hy matrix
 3. Check what Rhydis.1st/2nd/3rd contain - I believe it is the observations.
