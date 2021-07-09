@@ -13,6 +13,7 @@ Order in which the old program was run for old milk yield calculation. Now a tes
 4. [codeid.f](https://github.com/radgjafamidstod-landbunadarins/gamla_pipulina/wiki/codeid.f)
 5. [getif](https://github.com/radgjafamidstod-landbunadarins/gamla_pipulina/wiki/getif.f)
 6. [hysplit.f](https://github.com/radgjafamidstod-landbunadarins/gamla_pipulina/wiki/hysplit.f)
+7. [gengr.f](https://github.com/radgjafamidstod-landbunadarins/gamla_pipulina/wiki/gengr.f)
 
 
 ## Overview of current software and notes on the new software
