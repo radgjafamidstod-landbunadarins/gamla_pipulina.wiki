@@ -1,8 +1,6 @@
 [preppaprod.f](https://github.com/radgjafamidstod-landbunadarins/gamla_pipulina/blob/main/prepprod.f)
 
-This is a cleaning function. It quality filters **both** calving data and milk yield. I thinks this is the reason for why this is run still even though JHE has made a new program for the yield because quality filtering and coding of environmental effects for at least parts of the fertility data (calving interval) is done in this program.  
-
-It also does some coding of environmental things which might also be a reason why it is needed to run.  
+This is a cleaning program. It quality filters **both** calving data and milk yield. It is also does the coding of environmental variables. That is primarily the reason it needs to be run (and subsequent programs) since the other traits use Rmain (output of a downstream program) to get environmental variables for other traits.   
 
 **One should be able to exctract out of this program the quality filters for fertility and then throw away the rest of the program, since JHE program does the quality control for milk yield in the current model**  
 
