@@ -123,11 +123,11 @@ index.numb. -  description
 3	iaett(2) = prod(2,i) = ID of birthfarm of animal i  
 4	iaett(3) = prod(3,i) = individual id of animal i  
 5	iaett(4) = aett(4,pl) = vixl(4) = aett(7,i) = i4 = month of birth of animal i  
-6	iaett(5) = aett(5) = vixl(5) = aett(8) = ??  
-7	iaett(6) = aett(6) = vixl(6) = aett(9) = ??  
-8	iaett(7) = aett(7) = vixl(1) = aett(4) = ??  
-9	iaett(8) = aett(8) = vixl(2) = aett(5) = ??  
-10	iaett(9) = aett(9) = vixl(3) = aett(6) = ??  
+6	iaett(5) = aett(5) = vixl(5) = aett(8) = year of birth of animal i  
+7	iaett(6) = aett(6) = vixl(6) = aett(9) = farm of birth of animal i  
+8	iaett(7) = aett(7) = vixl(1) = aett(4) = ID of animal i  
+9	iaett(8) = aett(8) = vixl(2) = aett(5) = sire of animal i (long ID)  
+10	iaett(9) = aett(9) = vixl(3) = aett(6) = dam of animal i (long ID)  
 11	2 **Probably sex of animal**    
 12	prod(29,i) = farm number - busnr(skyrslu),  
 13	0 ** this is a placeholder for the new farm ID made in codeherd.f**    
