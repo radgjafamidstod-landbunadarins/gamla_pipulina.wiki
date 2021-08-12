@@ -12,7 +12,7 @@ According to the documentation in the function. This function does the following
 ## Detailed description
 
 `call exec('sort -n +0.10 -0.17 /home/elsa/Kyr/mjolk/vinnsla/Wxx0 -o/home/elsa/Kyr/mjolk/vinnsla/Wxx1') `
-1. First bit reads the file from `preppaprod.f`, sorts it and saves the sorted file to disc. It calls sort from unix CMD and numerically sorts. sort takes in the whole line as sort key - year of birth is first so the output is sorted by year of birth. **Have no clue what these +0.10 and -0.17 mean on the sort command..**
+1. First bit reads the file from `preppaprod.f`, sorts it and saves the sorted file to disc. It calls sort from unix CMD and numerically sorts. sort takes in the whole line as sort key - year of birth is first so the output is sorted by year of birth. **Have no clue what these +0.10 and -0.17 mean on the sort command..**  The `call exec` is the reason for why the programs wont compile on modern compilers. As this exec is a custom c command to use linux to sort. Should be handled differently as this is a recipe for problems.  
 2. Second part opens Wxx1 and puts in new codes for the farms (integer of length 4) 
 
 ```fortran  123 read(10,239,end=199)ny
