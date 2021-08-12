@@ -3,7 +3,8 @@ This program makes codes for herd numbers. It works similar to "codeherd.f" in t
 ## What it does  
 The function reads sequentially one line at a time. It checks if the number of the herd is larger then the number of the last herd. If it is larger, then it updates the ticker (ih1) by +1 and puts that into the new running ID for herds. The function then jumps back to segment 123 (the read function) and repeats for the next line of the input. When the read function reaches the end of file marker in the input it jumps to segment 199 and thereby out of the loop. 
   
-```fortran    123 read(10,210,end=199)ny
+```fortran    
+123 read(10,210,end=199)ny
         if(ny(2).gt.lasth)then
           ih1=ih1+1
           lasth=ny(2)
