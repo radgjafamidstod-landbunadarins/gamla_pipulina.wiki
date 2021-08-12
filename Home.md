@@ -20,7 +20,7 @@ Order in which the old program was run for old milk yield calculation. Now a tes
 ## Conformation traits, run order
 EBVs are calculated for both the old scoring and new scoring. The new scoring is in utli2/n17 while the old is in utli2/g8
 
-1.	Prepconf.f
+1.	[Prepconf.f](https://github.com/radgjafamidstod-landbunadarins/gamla_pipulina/wiki/prepconf.f)
 2.	CodeherdNYR.f
 3.	Allped.f
 4.	CodeidNYR.f
