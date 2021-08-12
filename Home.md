@@ -23,7 +23,7 @@ EBVs are calculated for both the old scoring and new scoring. The new scoring is
 1.	[Prepconf.f](https://github.com/radgjafamidstod-landbunadarins/gamla_pipulina/wiki/prepconf.f)
 2.	[CodeherdNYR.f](https://github.com/radgjafamidstod-landbunadarins/gamla_pipulina/wiki/codeherdNYR.f)
 3.	[Allped.f](https://github.com/radgjafamidstod-landbunadarins/gamla_pipulina/wiki/allped.f#conformation-traits-allpedf)  
-4.	CodeidNYR.f
+4.	[CodeidNYR.f](https://github.com/radgjafamidstod-landbunadarins/gamla_pipulina/wiki/codeid.f#codeidnyr-for-conformation-traits)
 5.	GetidNYR.f
 6.	HysplitNYR.f
 7.	Inbr.f
