@@ -6,7 +6,9 @@ A graphical representation of the program and its output is found [here](https:/
 
 Some notes on fortran code are found [here](https://github.com/radgjafamidstod-landbunadarins/gamla_pipulina/wiki/Fortran-memo)
 
-Order in which the old program was run for old milk yield calculation. Now a test day model is used - however the old code is still necessary for other traits. 
+## Milk yield
+
+Order in which the old program was run for old milk yield calculation. Now a test day model is used - however the old code is still necessary for other traits.
 1. [preppaprod.f](https://github.com/radgjafamidstod-landbunadarins/gamla_pipulina/wiki/preppaprod.f)  
 2. [codeherd.f](https://github.com/radgjafamidstod-landbunadarins/gamla_pipulina/wiki/codeherd.f)  
 3. [allped.f](https://github.com/radgjafamidstod-landbunadarins/gamla_pipulina/wiki/allped.f)  
@@ -14,6 +16,23 @@ Order in which the old program was run for old milk yield calculation. Now a tes
 5. [getif](https://github.com/radgjafamidstod-landbunadarins/gamla_pipulina/wiki/getif.f)
 6. [hysplit.f](https://github.com/radgjafamidstod-landbunadarins/gamla_pipulina/wiki/hysplit.f)
 7. [gengr.f](https://github.com/radgjafamidstod-landbunadarins/gamla_pipulina/wiki/gengr.f)
+
+## Conformation traits, run order
+EBVs are calculated for both the old scoring and new scoring. The new scoring is in utli2/n17 while the old is in utli2/g8
+
+1.	Prepconf.f
+2.	CodeherdNYR.f
+3.	Allped.f
+4.	CodeidNYR.f
+5.	GetidNYR.f
+6.	HysplitNYR.f
+7.	Inbr.f
+8.	Preimpl.f
+9.	Impl.f
+10.	Acc1.f
+11.	Acc2.f
+12.	Rescale.f
+13.	Kynbkyr.f
 
 
 ## Overview of current software and notes on the new software
