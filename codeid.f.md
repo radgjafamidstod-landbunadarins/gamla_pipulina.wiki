@@ -27,7 +27,7 @@ Structure of output, called conf.Rmain is:
 9. idam(2) = i7 =dam Huppa ID
 10. idam(3) = i4 =dam running ID (from Huppa)
 11. isex =i2=Sex of animal
-12.  ih2  = i4 = New running ID made in this program  
+12.  ih2  = i4 = Running herd ID  
 13.  idom(4)  = i3 = year of scoring -1900, i.e. 2010 will be 110
 14.  idom(37)  = i1 = Lactation (1 or 2)
 15.  idom(38)  = i2 = Age at first calving (pulled from Rmain from the product pathway)
