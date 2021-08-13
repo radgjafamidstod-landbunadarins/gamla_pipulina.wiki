@@ -6,6 +6,9 @@ A graphical representation of the program and its output is found [here](https:/
 
 Some notes on fortran code are found [here](https://github.com/radgjafamidstod-landbunadarins/gamla_pipulina/wiki/Fortran-memo)
 
+## Overall notes on code
+The code is quite outdated, as the code is not really written like a program, but a series of scripts that have to be manually edited quite substantially - then compiled and run. It also is built in such a way that it is necessary to run all the traits as the program uses files built in the calculation of production traits for fertility and also to get environmental codes for other traits. This means that efficiency gains are not realized by porting production traits to DMU as the whole of the old pipeline needs still to be maintained and run. The code will not compile on modern hardware as it has custom c functions to send commands to linux console to sort matrices.  
+
 ## Milk yield
 
 Order in which the old program was run for old milk yield calculation. Now a test day model is used - however the old code is still necessary for other traits.
