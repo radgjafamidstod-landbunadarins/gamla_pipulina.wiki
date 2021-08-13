@@ -1,6 +1,6 @@
 This is a program to make herd year codes for conformation traits. 
 
-It also includes some data quality steps. These should not be here, as programs should not mix data quality operations with the making of environmental codes. 
+It also includes some data quality steps. These should not be here, as programs should not mix data quality operations with the making of environmental codes. For discussion on how the hysplit function works, see [here](https://github.com/radgjafamidstod-landbunadarins/gamla_pipulina/wiki/hysplit.f)
 
 The program works with the following columns from Rmain. Farm ID is hj, fix has 4 elements, 
 
@@ -59,3 +59,47 @@ c         print *,fix(1),fix(2),dist(fix(1),fix(2)),ihy
         hy(id)=ihy
 ```
 
+Furthermore there is another quality filter on girth (bandmal) in the step where the herd-year fixed effect and the observation file is built. For clarity the whole of the loop is included below. 
+
+The program loops through the conf.Rmain and does the same check as above for year of scoring. If it is illegal it is set to zero and not written out. It then loops through all linear scoring traits j for animal i. If the animal has a value of 0 for a linear scoring trait, all of the values for all traits is set to missing (-999, note that in DMU the missing code is different, it is user defined as a value, usually -9999.0 if i remember correctly)
+
+```fortran
+      do i=1,noani
+        read(09,'(6x,i4,41x,i2,i4,i3,i1,i2,17f2.0)')
+     +  by,sex,fix,tr
+c...Her er aukasia vegna einhverra ruglfaerslana ur huppa.is
+        if(fix(2).lt.94.or.fix(2).gt.(93+noyears))then
+          fix(1)=0
+          fix(2)=0
+          fix(3)=0
+          fix(4)=0
+          do kk=1,17
+            tr(kk)=0.
+          enddo
+        endif
+        if(fix(2).gt.0)fix(2)=fix(2)-93
+c       write(30,'(i4,i6,i1,i2)')fix(1),hy(i),fix(3),fix(4) 
+c....old newprg starts
+        iath=0
+c...her er aukasia vegna bandmals sem er einhver rugltala i sumum tilfellum
+c...her er tha breytt testi thannig ad nullad ut ef eiginl 2-8 eru i einhverjum tilfellum
+c...null. 
+        do j=1,17
+          if(tr(j).eq.0)iath=1
+        enddo
+        if(iath.eq.1)then
+          do j=1,17
+            tr(j)=-999.
+          enddo
+          do j=1,4
+            fix(j)=0
+          enddo
+        endif
+        write(30,'(i4,i6,i1,i2)')fix(1),hy(i),fix(3),fix(4) 
+        write(21,'(17f5.0)')(tr(k),k=1,17)
+c...old filsplit.f
+        write(26,'(i4)')by
+        write(27,'(i1)')sex
+c.........old newprg ends
+      enddo
+```
