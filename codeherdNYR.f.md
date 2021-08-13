@@ -22,7 +22,7 @@ c... Write out to new file
 1. idom(1) = i4 = Birthyear
 2. idom(2) = i7 = HuppaIDnr
 3. idom(3) = i4 = RunningID (from huppa)
-4. ih2 = i4 = New running ID made in this program  
+4. ih2 = i4 = Running herd ID made in codeherdNYR  
 5. idom(4) = i3 = year of scoring -1900, i.e. 2010 will be 110
 6. idom(37) = i1 = Lactation (1 or 2)
 7. idom(38) = i2 = Age at first calving (pulled from Rmain from the product pathway)
