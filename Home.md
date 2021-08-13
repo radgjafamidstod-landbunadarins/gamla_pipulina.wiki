@@ -25,7 +25,7 @@ EBVs are calculated for both the old scoring and new scoring. The new scoring is
 3.	[Allped.f](https://github.com/radgjafamidstod-landbunadarins/gamla_pipulina/wiki/allped.f#conformation-traits-allpedf)  
 4.	[CodeidNYR.f](https://github.com/radgjafamidstod-landbunadarins/gamla_pipulina/wiki/codeid.f#codeidnyr-for-conformation-traits)
 5.	[GetidNYR.f](https://github.com/radgjafamidstod-landbunadarins/gamla_pipulina/wiki/getid.f)
-6.	HysplitNYR.f
+6.	[HysplitNYR.f](https://github.com/radgjafamidstod-landbunadarins/gamla_pipulina/wiki/hysplitNYR.f)
 7.	Inbr.f
 8.	Preimpl.f
 9.	Impl.f
