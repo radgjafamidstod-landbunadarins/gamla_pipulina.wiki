@@ -128,5 +128,5 @@ Other files written out (probably not needed since DMU has 1).
 * trait3.txt has the observations for all animals for protein yield 3 columns, 1st,2nd,3rd lactation  
 * trait4.txt has the observations for all animals for fat % 3 columns, 1st,2nd,3rd lactation  
 * trait5.txt has the observations for all animals for protein %. 3 columns, 1st,2nd,3rd lactation  
-* birthy.txt has the orginal farm id for all animals
+* birthy.txt has the birthyear for all animals
 * sex.txt has the sex of all animals
