@@ -19,6 +19,15 @@ Order in which the old program was run for old milk yield calculation. Now a tes
 5. [getif](https://github.com/radgjafamidstod-landbunadarins/gamla_pipulina/wiki/getif.f)
 6. [hysplit.f](https://github.com/radgjafamidstod-landbunadarins/gamla_pipulina/wiki/hysplit.f)
 7. [gengr.f](https://github.com/radgjafamidstod-landbunadarins/gamla_pipulina/wiki/gengr.f)
+8. vegnagg   
+9. Inbr.f  
+10. Preimpl.f  
+11. Impl.f  
+12. Acc1.f  
+13. Acc2.f  
+14. Rescale.f  
+15. Kynbkyr.f  
+
 
 ## Conformation traits, run order
 EBVs are calculated for both the old scoring and new scoring. The new scoring is in utli2/n17 while the old is in utli2/g8
