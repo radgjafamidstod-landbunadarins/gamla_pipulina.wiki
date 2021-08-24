@@ -19,7 +19,7 @@ Order in which the old program was run for old milk yield calculation. Now a tes
 5. [getif](https://github.com/radgjafamidstod-landbunadarins/gamla_pipulina/wiki/getif.f)
 6. [hysplit.f](https://github.com/radgjafamidstod-landbunadarins/gamla_pipulina/wiki/hysplit.f)
 7. [gengr.f](https://github.com/radgjafamidstod-landbunadarins/gamla_pipulina/wiki/gengr.f)
-8. vegnagg   
+8. [vegnagg_40](https://github.com/radgjafamidstod-landbunadarins/gamla_pipulina/wiki/vegnagg)   
 9. Inbr.f  
 10. Preimpl.f  
 11. Impl.f  
